@@ -1,7 +1,7 @@
 project(
   'listenmoe',
   'c',
-  version: '1.1.0',
+  version: '1.3.1',
   meson_version: '>= 0.62.0',
 )
 
