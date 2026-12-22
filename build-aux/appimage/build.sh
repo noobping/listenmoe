@@ -68,7 +68,7 @@ if [[ ! -f "$tool" ]]; then
   chmod +x "$tool"
 fi
 output="$PWD/listenmoe-$version-$arch.AppImage"
-ARCH="$arch" VERSION="$version" APPIMAGE_EXTRACT_AND_RUN=1 "$tool" \
+ARCH="$arch" VERSION="$version" APPIMAGE_EXTRACT_AND_RUN=1 AS_VALIDATE_NONET=1 "$tool" \
   --comp zstd \
   --updateinformation "gh-releases-zsync|noobping|listenmoe|latest|listenmoe-*-$arch.AppImage.zsync" \
   "$appdir" "$output"
